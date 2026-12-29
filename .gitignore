@@ -1,0 +1,30 @@
+cat > .gitignore <<'EOF'
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Model weights and caches
+.cache/
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.gguf
+
+# Windows metadata
+*:Zone.Identifier
+
+# IDE settings
+.vscode/
+.idea/
+EOF
